@@ -1,0 +1,7 @@
+U:\PA- 1\Aula 20_10_25\exemplo02-cores\exemplo02-cores\bin\Debug\exemplo02-cores.exe.config
+U:\PA- 1\Aula 20_10_25\exemplo02-cores\exemplo02-cores\bin\Debug\exemplo02-cores.exe
+U:\PA- 1\Aula 20_10_25\exemplo02-cores\exemplo02-cores\bin\Debug\exemplo02-cores.pdb
+U:\PA- 1\Aula 20_10_25\exemplo02-cores\exemplo02-cores\obj\Debug\exemplo02-cores.csproj.AssemblyReference.cache
+U:\PA- 1\Aula 20_10_25\exemplo02-cores\exemplo02-cores\obj\Debug\exemplo02-cores.csproj.CoreCompileInputs.cache
+U:\PA- 1\Aula 20_10_25\exemplo02-cores\exemplo02-cores\obj\Debug\exemplo02-cores.exe
+U:\PA- 1\Aula 20_10_25\exemplo02-cores\exemplo02-cores\obj\Debug\exemplo02-cores.pdb
